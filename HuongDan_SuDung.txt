@@ -1,0 +1,38 @@
+==================================================================
+      CÔNG CỤ KÍCH HOẠT WINDOWS & TỰ ĐỘNG HÓA MACRO
+==================================================================
+
+* Lưu ý: Phần mềm chạy độc lập dạng Portable, KHÔNG CẦN cài đặt Python hay bất kỳ phần mềm phụ trợ nào.
+
+I. TÍNH NĂNG 1: KÍCH HOẠT QUA ĐIỆN THOẠI (TAB 1)
+------------------------------------------------------------------
+1. Nhấp đúp vào tệp "KichHoat_Windows.exe" (Nếu có bảng thông báo UAC, chọn "Yes").
+2. Vùng kích hoạt mặc định đã được chọn sẵn là China (Trung Quốc).
+3. Phần mềm tự động lấy mã "Installation ID" (63 số) và tự động copy vào bộ nhớ tạm.
+4. Bấm nút "Copy (+ Vùng)" để gửi cho đối tác (Zalo/Email/Bot).
+5. Khi nhận lại mã "Confirmation ID" (48 số), dán vào ô Bước 2 và bấm nút "Kích hoạt".
+
+II. TÍNH NĂNG 2: TỰ ĐỘNG HÓA MACRO (TAB 2)
+------------------------------------------------------------------
+Phần mềm cho phép bạn tự do tạo kịch bản tự động hóa di chuột, click, gõ phím, copy/paste:
+- Phím tắt nhanh:
+  + [ F6 ]: BẮT ĐẦU CHẠY KỊCH BẢN (chạy tuần tự các bước từ trên xuống dưới).
+  + [ F7 ]: BẮT TỌA ĐỘ CHUỘT (chỉ cần rê chuột đến bất kỳ nút nào trên màn hình rồi nhấn F7, tọa độ X, Y sẽ tự động được điền vào ô!).
+  + [ ESC ]: DỪNG KHẨN CẤP (lập tức dừng mọi hành động).
+
+- Các loại thao tác hỗ trợ:
+  1. Click chuột trái / Click chuột phải / Click đúp tại tọa độ (X, Y).
+  2. Di chuyển chuột tới (X, Y).
+  3. Tự động dán Installation ID hoặc dán IID kèm Vùng.
+  4. Sao chép (Ctrl+C), Dán (Ctrl+V).
+  5. Phím tắt (Alt+Tab chuyển cửa sổ, Enter gửi tin, Esc, Tab,...).
+  6. Gõ văn bản tùy ý.
+  7. Thời gian chờ (Delay tính bằng giây).
+  8. Tự động bấm nút Kích hoạt.
+
+- Quản lý kịch bản:
+  + Nút "Lưu (.json)" để lưu kịch bản bạn vừa tạo thành file.
+  + Nút "Mở file" để tải lại kịch bản cũ khi mang sang máy khác.
+  + Nút "Kịch bản mẫu" để nạp ngay quy trình mẫu thông dụng.
+
+==================================================================
