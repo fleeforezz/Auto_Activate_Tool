@@ -140,6 +140,31 @@ class PhoneActivationApp(QMainWindow):
                 font-size: 12px;
                 min-height: 22px;
             }
+            QComboBox:hover {
+                border-color: #9ca3af;
+            }
+            QComboBox:focus {
+                border: 1.5px solid #0078d7;
+            }
+            QComboBox QAbstractItemView {
+                background-color: #ffffff;
+                color: #222222;
+                border: 1px solid #c9ced6;
+                selection-background-color: #e0f2fe;
+                selection-color: #0369a1;
+                outline: 0px;
+            }
+            QComboBox QAbstractItemView::item {
+                background-color: #ffffff;
+                color: #222222;
+                padding: 4px 8px;
+                min-height: 22px;
+            }
+            QComboBox QAbstractItemView::item:selected,
+            QComboBox QAbstractItemView::item:hover {
+                background-color: #e0f2fe;
+                color: #0369a1;
+            }
             QTabWidget::pane {
                 border: 1px solid #d1d5db;
                 background-color: #ffffff;
